@@ -1,3 +1,7 @@
 *.txt
 *.exe
 .vscode/settings.json
+
+*/*/part*.*
+!*/*/part1.c
+!*/*/part2.c
